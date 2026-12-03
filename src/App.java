@@ -3,7 +3,7 @@
 public class App {
 
 	public static void main(String[] args) {
-		String nombre = "Javier Torres";
+		String nombre = "desde github";
 		System.out.println("Examen UD2 de " + nombre);
 	}
 
